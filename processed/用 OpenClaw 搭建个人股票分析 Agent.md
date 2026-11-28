@@ -3,7 +3,7 @@ title: 用 OpenClaw 搭建个人股票分析 Agent
 source: raw_20260624_162450_58303955
 source_url: https://www.zhihu.com/question/2011480826848764785/answer/2011489116341149800
 created: '2026-06-29'
-updated: '2026-11-27'
+updated: '2026-11-28'
 tags:
 - OpenClaw
 - 量化交易
@@ -20,8 +20,8 @@ related:
 - 全面分析股票的十大维度：从股价到行业的系统框架
 - AI 时代个人量化交易可行路径与核心铁律
 - AI时代个人量化生存指南
-- Diagram Design：AI Agent 编辑型图表生成方案
-- Firecrawl：AI Agent 的网页知识基础设施
+- last30days：跨平台近期动态研究 Agent
+- OpenSRE：CI CD 可靠性开源 Agent
 - 个人趋势跟踪量化交易系统七年实践
 note_type: content
 ---
@@ -73,6 +73,6 @@ note_type: content
 - [[全面分析股票的十大维度：从股价到行业的系统框架]]
 - [[AI 时代个人量化交易可行路径与核心铁律]]
 - [[AI时代个人量化生存指南]]
-- [[Diagram Design：AI Agent 编辑型图表生成方案]]
-- [[Firecrawl：AI Agent 的网页知识基础设施]]
+- [[last30days：跨平台近期动态研究 Agent]]
+- [[OpenSRE：CI CD 可靠性开源 Agent]]
 - [[个人趋势跟踪量化交易系统七年实践]]

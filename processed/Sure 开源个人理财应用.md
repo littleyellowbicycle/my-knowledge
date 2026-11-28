@@ -3,7 +3,7 @@ title: Sure 开源个人理财应用
 source: raw_20261110_233132_692bb41e
 source_url: https://github.com/we-promise/sure
 created: '2026-11-10'
-updated: '2026-11-27'
+updated: '2026-11-28'
 tags:
 - 开源项目
 - 个人理财
@@ -15,14 +15,14 @@ note_type: content
 related:
 - Kronos：面向金融K线序列的首个开源基础模型
 - Wealthfolio：本地优先的个人财务追踪开源工具
-- AFFiNE 本地优先开源知识库与协作画布
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - Claude-BugHunter 开源安全技能包
+- Google Stitch Skills 开源技能库
+- OpenSRE：CI CD 可靠性开源 Agent
 - 移动应用商店合规预提交检查
-- AutoClip：本地优先 AI 视频剪辑与 MCP 工具
-- CLI-Anything：面向 AI 智能体的软件 CLI 封装框架
-- Cloudflare 多阶段安全审计 Skill
-- Cursor 插件生态与插件市场架构
+- AFFiNE 本地优先知识协作平台
+- AutoClip：本地优先的 AI 视频剪辑工具
+- CLI-Anything 软件智能体原生化框架
 ---
 
 # Sure 开源个人理财应用
@@ -108,11 +108,11 @@ Sure 已被明确描述为数据密集型应用，复杂请求可能出现性能
 ## 相关笔记
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
 - [[Wealthfolio：本地优先的个人财务追踪开源工具]]
-- [[AFFiNE 本地优先开源知识库与协作画布]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[Claude-BugHunter 开源安全技能包]]
+- [[Google Stitch Skills 开源技能库]]
+- [[OpenSRE：CI CD 可靠性开源 Agent]]
 - [[移动应用商店合规预提交检查]]
-- [[AutoClip：本地优先 AI 视频剪辑与 MCP 工具]]
-- [[CLI-Anything：面向 AI 智能体的软件 CLI 封装框架]]
-- [[Cloudflare 多阶段安全审计 Skill]]
-- [[Cursor 插件生态与插件市场架构]]
+- [[AFFiNE 本地优先知识协作平台]]
+- [[AutoClip：本地优先的 AI 视频剪辑工具]]
+- [[CLI-Anything 软件智能体原生化框架]]
