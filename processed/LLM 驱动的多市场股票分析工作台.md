@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-11-28'
+updated: '2026-11-29'
 tags:
 - AI
 - 股票研究
@@ -13,15 +13,15 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
-- AutoClip：本地优先的 AI 视频剪辑工具
-- Cursor 插件生态与仓库结构
-- Diagram Design：AI 代理的编辑式图表生成器
-- Google Stitch Skills 开源技能库
-- last30days：跨平台近期动态研究 Agent
-- OpenSRE：CI CD 可靠性开源 Agent
+- Diagram Design：Agent 生成品牌化编辑图表
+- Firecrawl 网页知识基础设施与 AI Agent 集成
+- Google Stitch Agent Skills 技能库
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
 - LLM辅助量化交易 daily_stock_analysis 11策略解析
+- AFFiNE 本地优先的开源知识管理平台
+- AutoClip：本地优先 AI 视频剪辑与 MCP 工具
+- Claude Trading Skills：个人投资者 AI 交易工作流
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,12 +160,12 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
-- [[AutoClip：本地优先的 AI 视频剪辑工具]]
-- [[Cursor 插件生态与仓库结构]]
-- [[Diagram Design：AI 代理的编辑式图表生成器]]
-- [[Google Stitch Skills 开源技能库]]
-- [[last30days：跨平台近期动态研究 Agent]]
-- [[OpenSRE：CI CD 可靠性开源 Agent]]
+- [[Diagram Design：Agent 生成品牌化编辑图表]]
+- [[Firecrawl 网页知识基础设施与 AI Agent 集成]]
+- [[Google Stitch Agent Skills 技能库]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
 - [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
+- [[AFFiNE 本地优先的开源知识管理平台]]
+- [[AutoClip：本地优先 AI 视频剪辑与 MCP 工具]]
+- [[Claude Trading Skills：个人投资者 AI 交易工作流]]
