@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-11-29'
+updated: '2026-11-30'
 tags:
 - AI
 - 股票研究
@@ -13,15 +13,15 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
-- Diagram Design：Agent 生成品牌化编辑图表
-- Firecrawl 网页知识基础设施与 AI Agent 集成
+- Diagram Design 图表生成 Agent Skill
 - Google Stitch Agent Skills 技能库
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
+- AFFiNE 开源知识协作工作台
 - LLM辅助量化交易 daily_stock_analysis 11策略解析
-- AFFiNE 本地优先的开源知识管理平台
-- AutoClip：本地优先 AI 视频剪辑与 MCP 工具
+- AutoClip：本地优先 AI 视频剪辑与 MCP 工作流
 - Claude Trading Skills：个人投资者 AI 交易工作流
+- Claude-BugHunter 开源安全技能包
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,12 +160,12 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
-- [[Diagram Design：Agent 生成品牌化编辑图表]]
-- [[Firecrawl 网页知识基础设施与 AI Agent 集成]]
+- [[Diagram Design 图表生成 Agent Skill]]
 - [[Google Stitch Agent Skills 技能库]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
+- [[AFFiNE 开源知识协作工作台]]
 - [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
-- [[AFFiNE 本地优先的开源知识管理平台]]
-- [[AutoClip：本地优先 AI 视频剪辑与 MCP 工具]]
+- [[AutoClip：本地优先 AI 视频剪辑与 MCP 工作流]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
+- [[Claude-BugHunter 开源安全技能包]]
