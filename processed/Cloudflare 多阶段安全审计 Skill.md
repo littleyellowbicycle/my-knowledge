@@ -3,7 +3,7 @@ title: Cloudflare 多阶段安全审计 Skill
 source: raw_20261020_233106_054929c5
 source_url: https://github.com/cloudflare/security-audit-skill
 created: '2026-10-20'
-updated: '2026-11-30'
+updated: '2026-12-01'
 tags:
 - 开源项目
 - AI
@@ -22,8 +22,8 @@ related:
 - OpenBot：自托管 AI 同事平台
 - 移动应用商店合规预提交检查
 - 闲鱼 AI 智能监控系统
-- Diagram Design 图表生成 Agent Skill
-- AFFiNE 开源知识协作工作台
+- Diagram Design：把审美规则写成代码的 AI 图表生成 Skill
+- AFFiNE：本地优先的开源知识管理平台
 ---
 
 # Cloudflare 多阶段安全审计 Skill
@@ -104,5 +104,5 @@ Cloudflare 的 security-audit-skill 将编码代理编排成一套六阶段、�
 - [[OpenBot：自托管 AI 同事平台]]
 - [[移动应用商店合规预提交检查]]
 - [[闲鱼 AI 智能监控系统]]
-- [[Diagram Design 图表生成 Agent Skill]]
-- [[AFFiNE 开源知识协作工作台]]
+- [[Diagram Design：把审美规则写成代码的 AI 图表生成 Skill]]
+- [[AFFiNE：本地优先的开源知识管理平台]]

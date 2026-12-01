@@ -3,7 +3,7 @@ title: Kronos：面向金融K线序列的首个开源基础模型
 source: raw_20261020_014255_c4757d03
 source_url: https://github.com/shiyu-coder/Kronos
 created: '2026-10-20'
-updated: '2026-11-30'
+updated: '2026-12-01'
 tags:
 - AI
 - 交易
@@ -18,12 +18,12 @@ related:
 - Sure 开源个人理财应用
 - Claude Trading Skills：个人投资者 AI 交易工作流
 - 基于 bt 与 alphalens 的多因子回测框架实践
-- OpenSRE：面向 CI CD 可靠性的开源 AI 运维代理
-- AFFiNE 开源知识协作工作台
+- AFFiNE：本地优先的开源知识管理平台
 - Claude-BugHunter 开源安全技能包
-- CLI-Anything：面向 AI Agent 的软件 CLI 化框架
-- Firecrawl 面向 AI Agent 的网页知识基础设施
+- Google Stitch Agent Skills 开源工具集
 - K线圆弧角度分析的核心观点
+- K线圆弧角度理论 金融市场的半圆数学
+- last30days：把十几个平台近 30 天信号交给 Agent 汇总的开源技能
 ---
 
 # Kronos：面向金融K线序列的首个开源基础模型
@@ -101,9 +101,9 @@ License：MIT。
 - [[Sure 开源个人理财应用]]
 - [[Claude Trading Skills：个人投资者 AI 交易工作流]]
 - [[基于 bt 与 alphalens 的多因子回测框架实践]]
-- [[OpenSRE：面向 CI CD 可靠性的开源 AI 运维代理]]
-- [[AFFiNE 开源知识协作工作台]]
+- [[AFFiNE：本地优先的开源知识管理平台]]
 - [[Claude-BugHunter 开源安全技能包]]
-- [[CLI-Anything：面向 AI Agent 的软件 CLI 化框架]]
-- [[Firecrawl 面向 AI Agent 的网页知识基础设施]]
+- [[Google Stitch Agent Skills 开源工具集]]
 - [[K线圆弧角度分析的核心观点]]
+- [[K线圆弧角度理论 金融市场的半圆数学]]
+- [[last30days：把十几个平台近 30 天信号交给 Agent 汇总的开源技能]]

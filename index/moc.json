@@ -384,45 +384,45 @@
     },
     "开源项目": {
       "notes": [
-        "AFFiNE 开源知识协作工作台.md",
-        "AutoClip：本地优先 AI 视频剪辑与 MCP 工作流.md",
-        "CLI-Anything：面向 AI Agent 的软件 CLI 化框架.md",
+        "AFFiNE：本地优先的开源知识管理平台.md",
+        "AutoClip：本地优先的 AI 视频剪辑工作流.md",
+        "CLI-Anything：AI Agent 软件命令行化框架.md",
         "Claude Trading Skills：个人投资者 AI 交易工作流.md",
         "Claude-BugHunter 开源安全技能包.md",
         "Cloudflare 多阶段安全审计 Skill.md",
-        "Cursor 插件生态：仓库架构与能力版图.md",
-        "Diagram Design 图表生成 Agent Skill.md",
+        "Cursor 官方插件生态与规范.md",
+        "Diagram Design：把审美规则写成代码的 AI 图表生成 Skill.md",
         "ECC：AI 编程代理工程系统.md",
-        "Firecrawl 面向 AI Agent 的网页知识基础设施.md",
-        "Ghost Downloader 3 跨平台一体化下载工具.md",
-        "Google Stitch Agent Skills 技能库.md",
+        "Firecrawl：AI 智能体网页知识基础设施.md",
+        "Ghost Downloader 3：跨平台一体化下载器.md",
+        "Google Stitch Agent Skills 开源工具集.md",
         "Kronos：面向金融K线序列的首个开源基础模型.md",
         "LLM 驱动的多市场股票分析工作台.md",
         "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "MiniMind 从零训练 64M 大模型.md",
-        "NGINX 开源仓库实践笔记.md",
+        "MiniMind 低成本训练 64M 大模型.md",
+        "NGINX 开源项目架构与使用指南.md",
         "OpenBot：自托管 AI 同事平台.md",
-        "OpenSRE：面向 CI CD 可靠性的开源 AI 运维代理.md",
+        "OpenSRE：CI CD 可靠性与事故诊断 Agent.md",
         "OpenShell 自主 AI 智能体安全运行时.md",
-        "OpenVINO 开源推理优化与部署.md",
+        "OpenVINO：跨平台 AI 推理优化与部署工具包.md",
         "Qbot 开源量化交易平台与经典技术指标策略实现.md",
         "Qbot 开源量化交易闭环系统.md",
         "Qbot 量化交易平台与均线类策略实现.md",
         "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Superpowers 编码智能体开发方法论.md",
+        "Superpowers 智能体软件开发方法.md",
         "Sure 开源个人理财应用.md",
         "TradingAgents 多智能体金融交易框架.md",
         "Wealthfolio：本地优先的个人财务追踪开源工具.md",
         "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "last30days：近30天多源研究 Agent.md",
+        "last30days：把十几个平台近 30 天信号交给 Agent 汇总的开源技能.md",
         "七年自建趋势跟踪交易系统实战复盘.md",
         "移动应用商店合规预提交检查.md",
         "闲鱼 AI 智能监控系统.md"
       ],
       "subtopics": [
         "AI",
-        "风险控制",
-        "量化交易"
+        "Agent",
+        "风险控制"
       ],
       "note_count": 34
     },
@@ -468,33 +468,33 @@
     },
     "AI": {
       "notes": [
-        "AFFiNE 开源知识协作工作台.md",
+        "AFFiNE：本地优先的开源知识管理平台.md",
         "AI 供应链卡脖子环节投资框架.md",
         "AI供应链卡脖子环节挖掘框架.md",
-        "AutoClip：本地优先 AI 视频剪辑与 MCP 工作流.md",
-        "CLI-Anything：面向 AI Agent 的软件 CLI 化框架.md",
+        "AutoClip：本地优先的 AI 视频剪辑工作流.md",
+        "CLI-Anything：AI Agent 软件命令行化框架.md",
         "Claude Trading Skills：个人投资者 AI 交易工作流.md",
         "Claude-BugHunter 开源安全技能包.md",
         "Cloudflare 多阶段安全审计 Skill.md",
-        "Cursor 插件生态：仓库架构与能力版图.md",
-        "Diagram Design 图表生成 Agent Skill.md",
+        "Cursor 官方插件生态与规范.md",
+        "Diagram Design：把审美规则写成代码的 AI 图表生成 Skill.md",
         "ECC：AI 编程代理工程系统.md",
-        "Firecrawl 面向 AI Agent 的网页知识基础设施.md",
-        "Google Stitch Agent Skills 技能库.md",
+        "Firecrawl：AI 智能体网页知识基础设施.md",
+        "Google Stitch Agent Skills 开源工具集.md",
         "Kronos：面向金融K线序列的首个开源基础模型.md",
         "LLM 驱动的多市场股票分析工作台.md",
-        "MiniMind 从零训练 64M 大模型.md",
+        "MiniMind 低成本训练 64M 大模型.md",
         "OpenBot：自托管 AI 同事平台.md",
-        "OpenSRE：面向 CI CD 可靠性的开源 AI 运维代理.md",
+        "OpenSRE：CI CD 可靠性与事故诊断 Agent.md",
         "OpenShell 自主 AI 智能体安全运行时.md",
-        "OpenVINO 开源推理优化与部署.md",
+        "OpenVINO：跨平台 AI 推理优化与部署工具包.md",
         "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
         "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
         "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Superpowers 编码智能体开发方法论.md",
+        "Superpowers 智能体软件开发方法.md",
         "Sure 开源个人理财应用.md",
         "TradingAgents 多智能体金融交易框架.md",
-        "last30days：近30天多源研究 Agent.md",
+        "last30days：把十几个平台近 30 天信号交给 Agent 汇总的开源技能.md",
         "移动应用商店合规预提交检查.md",
         "财报分析框架蒸馏为 AI Skill 的实践.md",
         "闲鱼 AI 智能监控系统.md"
@@ -502,7 +502,7 @@
       "subtopics": [
         "开源项目",
         "风险控制",
-        "MCP"
+        "Agent"
       ],
       "note_count": 30
     },
@@ -985,6 +985,27 @@
       ],
       "note_count": 12
     },
+    "Agent": {
+      "notes": [
+        "AutoClip：本地优先的 AI 视频剪辑工作流.md",
+        "CLI-Anything：AI Agent 软件命令行化框架.md",
+        "Diagram Design：把审美规则写成代码的 AI 图表生成 Skill.md",
+        "Google Stitch Agent Skills 开源工具集.md",
+        "LLM 驱动的多市场股票分析工作台.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "OpenSRE：CI CD 可靠性与事故诊断 Agent.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "last30days：把十几个平台近 30 天信号交给 Agent 汇总的开源技能.md",
+        "用 OpenClaw 搭建个人股票分析 Agent.md",
+        "用OpenClaw搭建个人股票分析Agent.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "量化交易"
+      ],
+      "note_count": 11
+    },
     "主力行为": {
       "notes": [
         "A股主力操盘四阶段周期与散户陷阱.md",
@@ -1049,7 +1070,7 @@
     },
     "管理": {
       "notes": [
-        "AFFiNE 开源知识协作工作台.md",
+        "AFFiNE：本地优先的开源知识管理平台.md",
         "七年自建趋势跟踪交易系统实战复盘.md",
         "大跌复盘三件事与组合沙箱工具.md",
         "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md",
@@ -1083,23 +1104,6 @@
         "板块轮动"
       ],
       "note_count": 8
-    },
-    "Agent": {
-      "notes": [
-        "Diagram Design 图表生成 Agent Skill.md",
-        "Google Stitch Agent Skills 技能库.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "用 OpenClaw 搭建个人股票分析 Agent.md",
-        "用OpenClaw搭建个人股票分析Agent.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "量化交易",
-        "股票研究"
-      ],
-      "note_count": 7
     },
     "筹码分布": {
       "notes": [
@@ -1188,7 +1192,7 @@
         "AI 时代个人量化交易可行路径与核心铁律.md",
         "AI时代个人量化生存指南.md",
         "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "MiniMind 从零训练 64M 大模型.md",
+        "MiniMind 低成本训练 64M 大模型.md",
         "daily_stock_analysis 项目11策略与LLM量化框架解析.md"
       ],
       "subtopics": [
@@ -1243,20 +1247,6 @@
       ],
       "note_count": 5
     },
-    "MCP": {
-      "notes": [
-        "AutoClip：本地优先 AI 视频剪辑与 MCP 工作流.md",
-        "Cursor 插件生态：仓库架构与能力版图.md",
-        "Firecrawl 面向 AI Agent 的网页知识基础设施.md",
-        "Google Stitch Agent Skills 技能库.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "视频剪辑"
-      ],
-      "note_count": 4
-    },
     "主力操盘": {
       "notes": [
         "A股主力炒作四阶段周期拆解.md",
@@ -1301,7 +1291,7 @@
     },
     "Python": {
       "notes": [
-        "Ghost Downloader 3 跨平台一体化下载工具.md",
+        "Ghost Downloader 3：跨平台一体化下载器.md",
         "Qbot 开源量化交易平台与经典技术指标策略实现.md",
         "Qbot 开源量化交易闭环系统.md",
         "轻量级 Alpha 多因子回测框架实践与量化系统本质思考.md"
@@ -1454,8 +1444,8 @@
     },
     "本地优先": {
       "notes": [
-        "AFFiNE 开源知识协作工作台.md",
-        "AutoClip：本地优先 AI 视频剪辑与 MCP 工作流.md",
+        "AFFiNE：本地优先的开源知识管理平台.md",
+        "AutoClip：本地优先的 AI 视频剪辑工作流.md",
         "Wealthfolio：本地优先的个人财务追踪开源工具.md"
       ],
       "subtopics": [
@@ -1475,6 +1465,19 @@
         "投资",
         "AI",
         "卡脖子环节"
+      ],
+      "note_count": 3
+    },
+    "MCP": {
+      "notes": [
+        "AutoClip：本地优先的 AI 视频剪辑工作流.md",
+        "Firecrawl：AI 智能体网页知识基础设施.md",
+        "Google Stitch Agent Skills 开源工具集.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "Agent"
       ],
       "note_count": 3
     },
@@ -2717,7 +2720,7 @@
     },
     "白板协作": {
       "notes": [
-        "AFFiNE 开源知识协作工作台.md"
+        "AFFiNE：本地优先的开源知识管理平台.md"
       ],
       "subtopics": [
         "开源项目",
@@ -2767,17 +2770,6 @@
         "AI",
         "投资",
         "卡脖子"
-      ],
-      "note_count": 1
-    },
-    "视频剪辑": {
-      "notes": [
-        "AutoClip：本地优先 AI 视频剪辑与 MCP 工作流.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "本地优先"
       ],
       "note_count": 1
     },
@@ -2924,25 +2916,14 @@
       ],
       "note_count": 1
     },
-    "CLI": {
+    "命令行工具": {
       "notes": [
-        "CLI-Anything：面向 AI Agent 的软件 CLI 化框架.md"
+        "CLI-Anything：AI Agent 软件命令行化框架.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "工具调用"
-      ],
-      "note_count": 1
-    },
-    "工具调用": {
-      "notes": [
-        "CLI-Anything：面向 AI Agent 的软件 CLI 化框架.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "CLI"
+        "Agent"
       ],
       "note_count": 1
     },
@@ -2970,18 +2951,18 @@
     },
     "Cursor插件": {
       "notes": [
-        "Cursor 插件生态：仓库架构与能力版图.md"
+        "Cursor 官方插件生态与规范.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "插件生态"
+        "开发者工具"
       ],
       "note_count": 1
     },
-    "插件生态": {
+    "开发者工具": {
       "notes": [
-        "Cursor 插件生态：仓库架构与能力版图.md"
+        "Cursor 官方插件生态与规范.md"
       ],
       "subtopics": [
         "AI",
@@ -2990,9 +2971,20 @@
       ],
       "note_count": 1
     },
-    "图表设计": {
+    "MCP集成": {
       "notes": [
-        "Diagram Design 图表生成 Agent Skill.md"
+        "Cursor 官方插件生态与规范.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "Cursor插件"
+      ],
+      "note_count": 1
+    },
+    "设计规范": {
+      "notes": [
+        "Diagram Design：把审美规则写成代码的 AI 图表生成 Skill.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3056,40 +3048,29 @@
     },
     "网页抓取": {
       "notes": [
-        "Firecrawl 面向 AI Agent 的网页知识基础设施.md"
+        "Firecrawl：AI 智能体网页知识基础设施.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "知识基础设施"
-      ],
-      "note_count": 1
-    },
-    "知识基础设施": {
-      "notes": [
-        "Firecrawl 面向 AI Agent 的网页知识基础设施.md"
-      ],
-      "subtopics": [
         "开源项目",
-        "AI",
-        "网页抓取"
+        "MCP"
       ],
       "note_count": 1
     },
     "下载工具": {
       "notes": [
-        "Ghost Downloader 3 跨平台一体化下载工具.md"
+        "Ghost Downloader 3：跨平台一体化下载器.md"
       ],
       "subtopics": [
         "开源项目",
-        "跨平台应用",
+        "跨平台",
         "Python"
       ],
       "note_count": 1
     },
-    "跨平台应用": {
+    "跨平台": {
       "notes": [
-        "Ghost Downloader 3 跨平台一体化下载工具.md"
+        "Ghost Downloader 3：跨平台一体化下载器.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3100,7 +3081,7 @@
     },
     "UI设计": {
       "notes": [
-        "Google Stitch Agent Skills 技能库.md"
+        "Google Stitch Agent Skills 开源工具集.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3153,25 +3134,25 @@
       ],
       "note_count": 1
     },
-    "信息检索": {
+    "多源检索": {
       "notes": [
-        "last30days：近30天多源研究 Agent.md"
+        "last30days：把十几个平台近 30 天信号交给 Agent 汇总的开源技能.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "多源聚合"
+        "开源项目",
+        "Agent"
       ],
       "note_count": 1
     },
-    "多源聚合": {
+    "舆情分析": {
       "notes": [
-        "last30days：近30天多源研究 Agent.md"
+        "last30days：把十几个平台近 30 天信号交给 Agent 汇总的开源技能.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "信息检索"
+        "开源项目",
+        "Agent"
       ],
       "note_count": 1
     },
@@ -3210,7 +3191,7 @@
     },
     "模型训练": {
       "notes": [
-        "MiniMind 从零训练 64M 大模型.md"
+        "MiniMind 低成本训练 64M 大模型.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3219,47 +3200,36 @@
       ],
       "note_count": 1
     },
-    "NGINX": {
-      "notes": [
-        "NGINX 开源仓库实践笔记.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "Web服务器",
-        "反向代理"
-      ],
-      "note_count": 1
-    },
     "Web服务器": {
       "notes": [
-        "NGINX 开源仓库实践笔记.md"
+        "NGINX 开源项目架构与使用指南.md"
       ],
       "subtopics": [
         "开源项目",
-        "NGINX",
-        "反向代理"
+        "反向代理",
+        "负载均衡"
       ],
       "note_count": 1
     },
     "反向代理": {
       "notes": [
-        "NGINX 开源仓库实践笔记.md"
+        "NGINX 开源项目架构与使用指南.md"
       ],
       "subtopics": [
         "开源项目",
-        "NGINX",
-        "Web服务器"
+        "Web服务器",
+        "负载均衡"
       ],
       "note_count": 1
     },
     "负载均衡": {
       "notes": [
-        "NGINX 开源仓库实践笔记.md"
+        "NGINX 开源项目架构与使用指南.md"
       ],
       "subtopics": [
         "开源项目",
-        "NGINX",
-        "Web服务器"
+        "Web服务器",
+        "反向代理"
       ],
       "note_count": 1
     },
@@ -3309,40 +3279,40 @@
     },
     "CI/CD": {
       "notes": [
-        "OpenSRE：面向 CI CD 可靠性的开源 AI 运维代理.md"
+        "OpenSRE：CI CD 可靠性与事故诊断 Agent.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "SRE"
+        "Agent"
       ],
       "note_count": 1
     },
-    "SRE": {
+    "可观测性": {
       "notes": [
-        "OpenSRE：面向 CI CD 可靠性的开源 AI 运维代理.md"
+        "OpenSRE：CI CD 可靠性与事故诊断 Agent.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "CI/CD"
+        "Agent"
       ],
       "note_count": 1
     },
-    "故障排查": {
+    "事件响应": {
       "notes": [
-        "OpenSRE：面向 CI CD 可靠性的开源 AI 运维代理.md"
+        "OpenSRE：CI CD 可靠性与事故诊断 Agent.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
-        "CI/CD"
+        "Agent"
       ],
       "note_count": 1
     },
     "推理优化": {
       "notes": [
-        "OpenVINO 开源推理优化与部署.md"
+        "OpenVINO：跨平台 AI 推理优化与部署工具包.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3353,7 +3323,7 @@
     },
     "模型部署": {
       "notes": [
-        "OpenVINO 开源推理优化与部署.md"
+        "OpenVINO：跨平台 AI 推理优化与部署工具包.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3364,7 +3334,7 @@
     },
     "边缘计算": {
       "notes": [
-        "OpenVINO 开源推理优化与部署.md"
+        "OpenVINO：跨平台 AI 推理优化与部署工具包.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3494,36 +3464,36 @@
       ],
       "note_count": 1
     },
-    "编码智能体": {
+    "智能体开发": {
       "notes": [
-        "Superpowers 编码智能体开发方法论.md"
+        "Superpowers 智能体软件开发方法.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "软件开发工作流"
-      ],
-      "note_count": 1
-    },
-    "软件开发工作流": {
-      "notes": [
-        "Superpowers 编码智能体开发方法论.md"
-      ],
-      "subtopics": [
-        "AI",
-        "开源项目",
-        "编码智能体"
+        "测试驱动开发"
       ],
       "note_count": 1
     },
     "测试驱动开发": {
       "notes": [
-        "Superpowers 编码智能体开发方法论.md"
+        "Superpowers 智能体软件开发方法.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "编码智能体"
+        "智能体开发"
+      ],
+      "note_count": 1
+    },
+    "软件开发方法": {
+      "notes": [
+        "Superpowers 智能体软件开发方法.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "智能体开发"
       ],
       "note_count": 1
     },
@@ -5819,5 +5789,5 @@
       "note_count": 1
     }
   },
-  "last_rebuilt": "2026-11-30T23:42:50"
+  "last_rebuilt": "2026-12-01T23:42:59"
 }

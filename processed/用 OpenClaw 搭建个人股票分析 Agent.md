@@ -3,7 +3,7 @@ title: 用 OpenClaw 搭建个人股票分析 Agent
 source: raw_20260624_162450_58303955
 source_url: https://www.zhihu.com/question/2011480826848764785/answer/2011489116341149800
 created: '2026-06-29'
-updated: '2026-11-30'
+updated: '2026-12-01'
 tags:
 - OpenClaw
 - 量化交易
@@ -20,9 +20,9 @@ related:
 - 全面分析股票的十大维度：从股价到行业的系统框架
 - AI 时代个人量化交易可行路径与核心铁律
 - AI时代个人量化生存指南
-- Diagram Design 图表生成 Agent Skill
-- Google Stitch Agent Skills 技能库
-- 个人趋势跟踪量化交易系统七年实践
+- CLI-Anything：AI Agent 软件命令行化框架
+- Google Stitch Agent Skills 开源工具集
+- last30days：把十几个平台近 30 天信号交给 Agent 汇总的开源技能
 note_type: content
 ---
 
@@ -73,6 +73,6 @@ note_type: content
 - [[全面分析股票的十大维度：从股价到行业的系统框架]]
 - [[AI 时代个人量化交易可行路径与核心铁律]]
 - [[AI时代个人量化生存指南]]
-- [[Diagram Design 图表生成 Agent Skill]]
-- [[Google Stitch Agent Skills 技能库]]
-- [[个人趋势跟踪量化交易系统七年实践]]
+- [[CLI-Anything：AI Agent 软件命令行化框架]]
+- [[Google Stitch Agent Skills 开源工具集]]
+- [[last30days：把十几个平台近 30 天信号交给 Agent 汇总的开源技能]]
