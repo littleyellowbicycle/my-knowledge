@@ -3,7 +3,7 @@ title: ECC：AI 编程代理工程系统
 source: raw_20261117_233130_40b45467
 source_url: https://github.com/affaan-m/ECC
 created: '2026-11-17'
-updated: '2026-12-01'
+updated: '2026-12-02'
 tags:
 - 开源项目
 - AI
@@ -20,8 +20,8 @@ related:
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
 - 移动应用商店合规预提交检查
-- AutoClip：本地优先的 AI 视频剪辑工作流
-- CLI-Anything：AI Agent 软件命令行化框架
+- AutoClip 本地优先 AI 视频剪辑项目
+- CLI-Anything：面向 AI Agent 的软件命令行化框架
 ---
 
 # ECC：AI 编程代理工程系统
@@ -117,5 +117,5 @@ npx ecc-universal@2.2.3 install --guided
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[移动应用商店合规预提交检查]]
-- [[AutoClip：本地优先的 AI 视频剪辑工作流]]
-- [[CLI-Anything：AI Agent 软件命令行化框架]]
+- [[AutoClip 本地优先 AI 视频剪辑项目]]
+- [[CLI-Anything：面向 AI Agent 的软件命令行化框架]]

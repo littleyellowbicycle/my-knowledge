@@ -3,7 +3,7 @@ title: LLM 驱动的多市场股票分析工作台
 source: raw_20261109_233123_05fba0bc
 source_url: https://github.com/ZhuLinsen/daily_stock_analysis
 created: '2026-11-09'
-updated: '2026-12-01'
+updated: '2026-12-02'
 tags:
 - AI
 - 股票研究
@@ -13,15 +13,15 @@ status: processed
 note_type: content
 related:
 - daily_stock_analysis 项目11策略与LLM量化框架解析
-- AutoClip：本地优先的 AI 视频剪辑工作流
-- CLI-Anything：AI Agent 软件命令行化框架
-- Diagram Design：把审美规则写成代码的 AI 图表生成 Skill
-- Google Stitch Agent Skills 开源工具集
-- last30days：把十几个平台近 30 天信号交给 Agent 汇总的开源技能
-- OpenSRE：CI CD 可靠性与事故诊断 Agent
+- Diagram Design：AI Agent 的编辑式图表生成技能
+- Google Stitch Design Skills 开源技能库
 - 用 OpenClaw 搭建个人股票分析 Agent
 - 用OpenClaw搭建个人股票分析Agent
+- AFFiNE：本地优先的开源知识工作台
 - LLM辅助量化交易 daily_stock_analysis 11策略解析
+- AutoClip 本地优先 AI 视频剪辑项目
+- Claude Trading Skills：个人投资者 AI 交易工作流
+- Claude-BugHunter 开源安全技能包
 ---
 
 # LLM 驱动的多市场股票分析工作台
@@ -160,12 +160,12 @@ python main.py --serve-only
 
 ## 相关笔记
 - [[daily_stock_analysis 项目11策略与LLM量化框架解析]]
-- [[AutoClip：本地优先的 AI 视频剪辑工作流]]
-- [[CLI-Anything：AI Agent 软件命令行化框架]]
-- [[Diagram Design：把审美规则写成代码的 AI 图表生成 Skill]]
-- [[Google Stitch Agent Skills 开源工具集]]
-- [[last30days：把十几个平台近 30 天信号交给 Agent 汇总的开源技能]]
-- [[OpenSRE：CI CD 可靠性与事故诊断 Agent]]
+- [[Diagram Design：AI Agent 的编辑式图表生成技能]]
+- [[Google Stitch Design Skills 开源技能库]]
 - [[用 OpenClaw 搭建个人股票分析 Agent]]
 - [[用OpenClaw搭建个人股票分析Agent]]
+- [[AFFiNE：本地优先的开源知识工作台]]
 - [[LLM辅助量化交易 daily_stock_analysis 11策略解析]]
+- [[AutoClip 本地优先 AI 视频剪辑项目]]
+- [[Claude Trading Skills：个人投资者 AI 交易工作流]]
+- [[Claude-BugHunter 开源安全技能包]]

@@ -3,7 +3,7 @@ title: OpenBot：自托管 AI 同事平台
 source: raw_20261029_233117_d0a86411
 source_url: https://github.com/CopilotKit/OpenBot
 created: '2026-10-29'
-updated: '2026-12-01'
+updated: '2026-12-02'
 tags:
 - 开源项目
 - AI
@@ -20,9 +20,9 @@ related:
 - 闲鱼 AI 智能监控系统
 - Claude-BugHunter 开源安全技能包
 - Cloudflare 多阶段安全审计 Skill
+- Last30Days：多源近期研究与信号聚合智能体
+- Superpowers：智能体软件开发框架
 - 移动应用商店合规预提交检查
-- AFFiNE：本地优先的开源知识管理平台
-- AutoClip：本地优先的 AI 视频剪辑工作流
 ---
 
 # OpenBot：自托管 AI 同事平台
@@ -113,6 +113,6 @@ related:
 - [[闲鱼 AI 智能监控系统]]
 - [[Claude-BugHunter 开源安全技能包]]
 - [[Cloudflare 多阶段安全审计 Skill]]
+- [[Last30Days：多源近期研究与信号聚合智能体]]
+- [[Superpowers：智能体软件开发框架]]
 - [[移动应用商店合规预提交检查]]
-- [[AFFiNE：本地优先的开源知识管理平台]]
-- [[AutoClip：本地优先的 AI 视频剪辑工作流]]
