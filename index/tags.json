@@ -9,31 +9,31 @@
     "A股三次冲关4000点的逻辑变迁与策略比较.md"
   ],
   "AI": [
-    "AFFiNE：本地优先的开源知识工作台.md",
+    "AFFiNE：本地优先的开源知识协作平台.md",
     "AI 供应链卡脖子环节投资框架.md",
     "AI供应链卡脖子环节挖掘框架.md",
-    "AutoClip 本地优先 AI 视频剪辑项目.md",
-    "CLI-Anything：面向 AI Agent 的软件命令行化框架.md",
+    "AutoClip：本地优先的开源 AI 视频剪辑器.md",
+    "CLI-Anything：AI Agent 原生 CLI 生成与分发框架.md",
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
-    "Cursor 插件生态与官方插件仓库.md",
-    "Diagram Design：AI Agent 的编辑式图表生成技能.md",
+    "Cursor 官方插件生态与工程实践.md",
+    "Diagram Design：AI 代理的编辑级图表生成.md",
     "ECC：AI 编程代理工程系统.md",
-    "Firecrawl：AI 智能体的网页知识基础设施.md",
-    "Google Stitch Design Skills 开源技能库.md",
+    "Firecrawl：AI 智能体网页知识基础设施.md",
+    "Google Stitch Design Skills 工作流.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
-    "Last30Days：多源近期研究与信号聚合智能体.md",
-    "MiniMind 64M 大模型训练实践.md",
+    "Last30Days：近 30 天多平台代理研究.md",
+    "MiniMind 低成本训练 64M 大语言模型.md",
     "OpenBot：自托管 AI 同事平台.md",
-    "OpenSRE：自托管的 CI CD 可靠性 Agent.md",
+    "OpenSRE：CI CD 可靠性与事件调查 Agent.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
-    "OpenVINO：跨平台 AI 推理优化与部署工具包.md",
+    "OpenVINO 深度学习推理优化与部署.md",
     "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
     "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
-    "Superpowers：智能体软件开发框架.md",
+    "Superpowers 编程代理软件开发框架.md",
     "Sure 开源个人理财应用.md",
     "TradingAgents 多智能体金融交易框架.md",
     "移动应用商店合规预提交检查.md",
@@ -41,10 +41,15 @@
     "闲鱼 AI 智能监控系统.md"
   ],
   "Agent": [
-    "Diagram Design：AI Agent 的编辑式图表生成技能.md",
-    "Google Stitch Design Skills 开源技能库.md",
+    "AutoClip：本地优先的开源 AI 视频剪辑器.md",
+    "CLI-Anything：AI Agent 原生 CLI 生成与分发框架.md",
+    "Cursor 官方插件生态与工程实践.md",
+    "Diagram Design：AI 代理的编辑级图表生成.md",
+    "Google Stitch Design Skills 工作流.md",
     "LLM 驱动的多市场股票分析工作台.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+    "Last30Days：近 30 天多平台代理研究.md",
+    "OpenSRE：CI CD 可靠性与事件调查 Agent.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
     "用 OpenClaw 搭建个人股票分析 Agent.md",
     "用OpenClaw搭建个人股票分析Agent.md"
@@ -119,11 +124,11 @@
   "B站学习": [
     "2万元交易员付费课性价比存疑 B站免费资源更优.md"
   ],
-  "CI/CD 可靠性": [
-    "OpenSRE：自托管的 CI CD 可靠性 Agent.md"
+  "CI/CD": [
+    "OpenSRE：CI CD 可靠性与事件调查 Agent.md"
   ],
-  "CLI 工具链": [
-    "CLI-Anything：面向 AI Agent 的软件命令行化框架.md"
+  "CLI工具": [
+    "CLI-Anything：AI Agent 原生 CLI 生成与分发框架.md"
   ],
   "CRS": [
     "新加坡野鸡大学套利：低成本获取海外金融账户的灰色路径.md"
@@ -138,16 +143,13 @@
     "高派息ETF组合与Covered Call策略解析.md",
     "高派息ETF组合：Covered Call策略驱动的月度现金流方案.md"
   ],
-  "Cursor": [
-    "Cursor 插件生态与官方插件仓库.md"
+  "Cursor插件": [
+    "Cursor 官方插件生态与工程实践.md"
   ],
   "DCF模型": [
     "投资视角下的上市公司年报阅读框架.md",
     "牛市形成的三驾马车与四大规律.md",
     "牛市的形成逻辑：三驾马车与全球规律.md"
-  ],
-  "DevOps": [
-    "OpenSRE：自托管的 CI CD 可靠性 Agent.md"
   ],
   "Docker": [
     "闲鱼 AI 智能监控系统.md"
@@ -212,16 +214,15 @@
     "Qbot 量化交易平台与均线类策略实现.md"
   ],
   "MCP": [
-    "AutoClip 本地优先 AI 视频剪辑项目.md",
-    "Cursor 插件生态与官方插件仓库.md",
-    "Firecrawl：AI 智能体的网页知识基础设施.md",
-    "Google Stitch Design Skills 开源技能库.md"
+    "AutoClip：本地优先的开源 AI 视频剪辑器.md",
+    "Cursor 官方插件生态与工程实践.md",
+    "Google Stitch Design Skills 工作流.md"
   ],
   "MR Dang": [
     "知乎与支付宝开源投资博主汇总与抄作业哲学.md"
   ],
   "NGINX": [
-    "NGINX 架构、配置与部署.md"
+    "NGINX 架构、安装与核心能力.md"
   ],
   "Nodeseek": [
     "V2EX Nodeseek Linux.do 三个淘货交易板块推荐.md"
@@ -239,8 +240,11 @@
   "Playwright": [
     "闲鱼 AI 智能监控系统.md"
   ],
+  "PyTorch": [
+    "MiniMind 低成本训练 64M 大语言模型.md"
+  ],
   "Python": [
-    "Ghost Downloader 3 多协议跨平台下载器.md",
+    "Ghost Downloader 3：跨平台多功能下载器.md",
     "Qbot 开源量化交易平台与经典技术指标策略实现.md",
     "Qbot 开源量化交易闭环系统.md",
     "轻量级 Alpha 多因子回测框架实践与量化系统本质思考.md"
@@ -261,12 +265,6 @@
   "Rust": [
     "Wealthfolio：本地优先的个人财务追踪开源工具.md"
   ],
-  "SRE": [
-    "OpenSRE：自托管的 CI CD 可靠性 Agent.md"
-  ],
-  "SVG": [
-    "Diagram Design：AI Agent 的编辑式图表生成技能.md"
-  ],
   "Serenity": [
     "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md"
   ],
@@ -274,10 +272,16 @@
     "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md"
   ],
   "UI设计": [
-    "Google Stitch Design Skills 开源技能库.md"
+    "Google Stitch Design Skills 工作流.md"
   ],
   "V2EX": [
     "V2EX Nodeseek Linux.do 三个淘货交易板块推荐.md"
+  ],
+  "Web抓取": [
+    "Firecrawl：AI 智能体网页知识基础设施.md"
+  ],
+  "Web服务器": [
+    "NGINX 架构、安装与核心能力.md"
   ],
   "WorldQuant": [
     "量化投资入门三步法：从认知到实战的系统路径.md"
@@ -293,8 +297,8 @@
   "下沉市场": [
     "环南京都市圈的极致性价比生活图景.md"
   ],
-  "下载工具": [
-    "Ghost Downloader 3 多协议跨平台下载器.md"
+  "下载器": [
+    "Ghost Downloader 3：跨平台多功能下载器.md"
   ],
   "不对称网格": [
     "ETF 网格交易实战：标的选择、不对称网格与费率优势.md"
@@ -530,9 +534,6 @@
   "供应链安全": [
     "SkillSpector：AI Agent 技能安全扫描器.md"
   ],
-  "信息聚合": [
-    "Last30Days：多源近期研究与信号聚合智能体.md"
-  ],
   "信用紧缩": [
     "中国房价与债务周期：顶部不可维持的底层逻辑.md"
   ],
@@ -593,6 +594,9 @@
     "A股散户投资框架：ETF优先与独立择时.md",
     "A股题材投资逻辑与产业链选股框架.md"
   ],
+  "协作白板": [
+    "AFFiNE：本地优先的开源知识协作平台.md"
+  ],
   "卡脖子": [
     "AI供应链卡脖子环节挖掘框架.md"
   ],
@@ -613,9 +617,6 @@
   "县域经济": [
     "县城产业兴衰研究法与多元商业逻辑.md"
   ],
-  "反向代理": [
-    "NGINX 架构、配置与部署.md"
-  ],
   "反弹与反转": [
     "股票承接力与反弹反转判断.md"
   ],
@@ -624,6 +625,9 @@
   ],
   "反身性理论": [
     "金融炼金术的智识真诚.md"
+  ],
+  "可观测性": [
+    "OpenSRE：CI CD 可靠性与事件调查 Agent.md"
   ],
   "可转债": [
     "低频量化投资：指标筛选结合条件单的极简框架.md"
@@ -712,8 +716,8 @@
   "国际比较": [
     "时代十字路口：日德美对东大的经济警示.md"
   ],
-  "图表设计": [
-    "Diagram Design：AI Agent 的编辑式图表生成技能.md"
+  "图表生成": [
+    "Diagram Design：AI 代理的编辑级图表生成.md"
   ],
   "圆弧底": [
     "K线圆弧角度分析的核心观点.md",
@@ -832,9 +836,6 @@
   "多智能体": [
     "TradingAgents 多智能体金融交易框架.md"
   ],
-  "多源检索": [
-    "Last30Days：多源近期研究与信号聚合智能体.md"
-  ],
   "大盘股": [
     "矿股永续增长与大盘低估的本质.md",
     "矿股的永续增长与低估值悖论.md"
@@ -846,7 +847,7 @@
     "AI 时代个人量化交易可行路径与核心铁律.md",
     "AI时代个人量化生存指南.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-    "MiniMind 64M 大模型训练实践.md",
+    "MiniMind 低成本训练 64M 大语言模型.md",
     "daily_stock_analysis 项目11策略与LLM量化框架解析.md"
   ],
   "大额存单": [
@@ -947,9 +948,6 @@
   "居民杠杆": [
     "中国房价周期与资产折旧陷阱.md"
   ],
-  "工具注册中心": [
-    "CLI-Anything：面向 AI Agent 的软件命令行化框架.md"
-  ],
   "差异化经营": [
     "县城产业兴衰研究与差异化经营案例.md"
   ],
@@ -1000,33 +998,33 @@
     "知乎开源投资博主跟单指南.md"
   ],
   "开源项目": [
-    "AFFiNE：本地优先的开源知识工作台.md",
-    "AutoClip 本地优先 AI 视频剪辑项目.md",
-    "CLI-Anything：面向 AI Agent 的软件命令行化框架.md",
+    "AFFiNE：本地优先的开源知识协作平台.md",
+    "AutoClip：本地优先的开源 AI 视频剪辑器.md",
+    "CLI-Anything：AI Agent 原生 CLI 生成与分发框架.md",
     "Claude Trading Skills：个人投资者 AI 交易工作流.md",
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md",
-    "Cursor 插件生态与官方插件仓库.md",
-    "Diagram Design：AI Agent 的编辑式图表生成技能.md",
+    "Cursor 官方插件生态与工程实践.md",
+    "Diagram Design：AI 代理的编辑级图表生成.md",
     "ECC：AI 编程代理工程系统.md",
-    "Firecrawl：AI 智能体的网页知识基础设施.md",
-    "Ghost Downloader 3 多协议跨平台下载器.md",
-    "Google Stitch Design Skills 开源技能库.md",
+    "Firecrawl：AI 智能体网页知识基础设施.md",
+    "Ghost Downloader 3：跨平台多功能下载器.md",
+    "Google Stitch Design Skills 工作流.md",
     "Kronos：面向金融K线序列的首个开源基础模型.md",
     "LLM 驱动的多市场股票分析工作台.md",
     "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-    "Last30Days：多源近期研究与信号聚合智能体.md",
-    "MiniMind 64M 大模型训练实践.md",
-    "NGINX 架构、配置与部署.md",
+    "Last30Days：近 30 天多平台代理研究.md",
+    "MiniMind 低成本训练 64M 大语言模型.md",
+    "NGINX 架构、安装与核心能力.md",
     "OpenBot：自托管 AI 同事平台.md",
-    "OpenSRE：自托管的 CI CD 可靠性 Agent.md",
+    "OpenSRE：CI CD 可靠性与事件调查 Agent.md",
     "OpenShell 自主 AI 智能体安全运行时.md",
-    "OpenVINO：跨平台 AI 推理优化与部署工具包.md",
+    "OpenVINO 深度学习推理优化与部署.md",
     "Qbot 开源量化交易平台与经典技术指标策略实现.md",
     "Qbot 开源量化交易闭环系统.md",
     "Qbot 量化交易平台与均线类策略实现.md",
     "SkillSpector：AI Agent 技能安全扫描器.md",
-    "Superpowers：智能体软件开发框架.md",
+    "Superpowers 编程代理软件开发框架.md",
     "Sure 开源个人理财应用.md",
     "TradingAgents 多智能体金融交易框架.md",
     "Wealthfolio：本地优先的个人财务追踪开源工具.md",
@@ -1316,14 +1314,8 @@
   "换手率": [
     "CH4因子模型：A股四维定价框架与实战应用.md"
   ],
-  "推理优化": [
-    "OpenVINO：跨平台 AI 推理优化与部署工具包.md"
-  ],
   "提示工程": [
     "财报分析框架蒸馏为 AI Skill 的实践.md"
-  ],
-  "插件生态": [
-    "Cursor 插件生态与官方插件仓库.md"
   ],
   "操盘逻辑": [
     "主力吸筹识别与筹码分布实战.md"
@@ -1386,9 +1378,7 @@
     "Kronos 金融时序基础模型：把 K 线当语言处理的清华开源方案.md"
   ],
   "智能体平台": [
-    "Last30Days：多源近期研究与信号聚合智能体.md",
-    "OpenBot：自托管 AI 同事平台.md",
-    "Superpowers：智能体软件开发框架.md"
+    "OpenBot：自托管 AI 同事平台.md"
   ],
   "智能网格": [
     "ETF 网格交易实战：标的选择、不对称网格与费率优势.md"
@@ -1400,8 +1390,8 @@
     "国家队去杠杆操盘手法与沪深300ETF成交量观察策略.md"
   ],
   "本地优先": [
-    "AFFiNE：本地优先的开源知识工作台.md",
-    "AutoClip 本地优先 AI 视频剪辑项目.md",
+    "AFFiNE：本地优先的开源知识协作平台.md",
+    "AutoClip：本地优先的开源 AI 视频剪辑器.md",
     "Wealthfolio：本地优先的个人财务追踪开源工具.md"
   ],
   "本金安全": [
@@ -1452,10 +1442,10 @@
     "连跌反弹统计策略与1124建仓法.md"
   ],
   "模型训练": [
-    "MiniMind 64M 大模型训练实践.md"
+    "MiniMind 低成本训练 64M 大语言模型.md"
   ],
   "模型部署": [
-    "OpenVINO：跨平台 AI 推理优化与部署工具包.md"
+    "OpenVINO 深度学习推理优化与部署.md"
   ],
   "止损": [
     "BOLL短线两种高胜率策略与仓位管理.md",
@@ -1513,7 +1503,7 @@
     "主力猎取的是流动性而非散户本身.md"
   ],
   "测试驱动开发": [
-    "Superpowers：智能体软件开发框架.md"
+    "Superpowers 编程代理软件开发框架.md"
   ],
   "海外券商": [
     "新加坡野鸡大学套利：低成本获取海外金融账户的灰色路径.md"
@@ -1536,6 +1526,9 @@
     "涨停板十种形态操盘逻辑与留走策略.md",
     "涨停板操盘密码：10种形态的主力意图与留走策略.md",
     "游资庄家的真实赚钱逻辑.md"
+  ],
+  "深度学习推理": [
+    "OpenVINO 深度学习推理优化与部署.md"
   ],
   "港股": [
     "ETF懒人组合实战 中美港三地红利配置.md",
@@ -1604,9 +1597,6 @@
   "留学跳板": [
     "新加坡学生签作为海外金融账户入口.md"
   ],
-  "白板工具": [
-    "AFFiNE：本地优先的开源知识工作台.md"
-  ],
   "白马股": [
     "高红利白马股均线买卖策略.md"
   ],
@@ -1654,7 +1644,7 @@
     "股票付费内容的定价与价值审视.md"
   ],
   "知识基础设施": [
-    "Firecrawl：AI 智能体的网页知识基础设施.md"
+    "Firecrawl：AI 智能体网页知识基础设施.md"
   ],
   "知识归档": [
     "寒武纪的鳄鱼知乎内容归档.md"
@@ -1681,6 +1671,9 @@
   ],
   "磷化工": [
     "中粮糖业与云天化高股息标的观察.md"
+  ],
+  "社交搜索": [
+    "Last30Days：近 30 天多平台代理研究.md"
   ],
   "私有化部署": [
     "OpenBot：自托管 AI 同事平台.md"
@@ -1725,7 +1718,7 @@
     "国产科技主升浪在即，锂电五月迎加速段.md"
   ],
   "管理": [
-    "AFFiNE：本地优先的开源知识工作台.md",
+    "AFFiNE：本地优先的开源知识协作平台.md",
     "七年自建趋势跟踪交易系统实战复盘.md",
     "大跌复盘三件事与组合沙箱工具.md",
     "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md",
@@ -1762,9 +1755,6 @@
   "网络安全": [
     "Claude-BugHunter 开源安全技能包.md",
     "Cloudflare 多阶段安全审计 Skill.md"
-  ],
-  "网页抓取": [
-    "Firecrawl：AI 智能体的网页知识基础设施.md"
   ],
   "美股": [
     "无脑执行投资策略：三段式仓位管理法.md",
@@ -1823,6 +1813,7 @@
     "AI供应链卡脖子环节挖掘框架.md"
   ],
   "自动化": [
+    "CLI-Anything：AI Agent 原生 CLI 生成与分发框架.md",
     "用 OpenClaw 搭建个人股票分析 Agent.md",
     "用OpenClaw搭建个人股票分析Agent.md",
     "移动应用商店合规预提交检查.md",
@@ -1873,7 +1864,7 @@
     "牛市见顶信号对比框架 2015 vs 2025.md"
   ],
   "视频剪辑": [
-    "AutoClip 本地优先 AI 视频剪辑项目.md"
+    "AutoClip：本地优先的开源 AI 视频剪辑器.md"
   ],
   "认知升级": [
     "穷富差距的本质：时间、砸钱与使用权的三重分野.md"
@@ -1887,6 +1878,9 @@
   "认知迭代": [
     "股票投资的学习门槛与能力自检.md"
   ],
+  "设计系统": [
+    "Google Stitch Design Skills 工作流.md"
+  ],
   "读书笔记": [
     "索罗斯与金融炼金术的阅读感受.md",
     "金融炼金术的智识真诚.md"
@@ -1899,7 +1893,7 @@
     "分钟级K线涨跌跟随策略的回测：高频交易是负和博弈.md"
   ],
   "负载均衡": [
-    "NGINX 架构、配置与部署.md"
+    "NGINX 架构、安装与核心能力.md"
   ],
   "财产分割": [
     "郭律师与龙飞律师：婚姻家事法律科普的两种视角.md",
@@ -2058,13 +2052,13 @@
     "股票市场术语民间图解.md"
   ],
   "跨平台应用": [
-    "Ghost Downloader 3 多协议跨平台下载器.md"
+    "Ghost Downloader 3：跨平台多功能下载器.md"
   ],
   "身份规划": [
     "新加坡学生签作为海外金融账户入口.md"
   ],
   "软件开发": [
-    "Superpowers：智能体软件开发框架.md"
+    "Superpowers 编程代理软件开发框架.md"
   ],
   "连跌反弹": [
     "连跌反弹概率策略与1124建仓法.md",
