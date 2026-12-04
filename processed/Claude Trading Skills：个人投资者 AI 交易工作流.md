@@ -3,7 +3,7 @@ title: Claude Trading Skills：个人投资者 AI 交易工作流
 source: raw_20261113_233155_da42709b
 source_url: https://github.com/tradermonty/claude-trading-skills
 created: '2026-11-13'
-updated: '2026-12-03'
+updated: '2026-12-04'
 tags:
 - 开源项目
 - AI
@@ -20,8 +20,8 @@ related:
 - 闲鱼 AI 智能监控系统
 - Cloudflare 多阶段安全审计 Skill
 - Kronos：面向金融K线序列的首个开源基础模型
+- OpenWorker：本地优先的桌面智能体与 Harness SDK
 - TradingAgents 多智能体金融交易框架
-- 移动应用商店合规预提交检查
 ---
 
 # Claude Trading Skills：个人投资者 AI 交易工作流
@@ -130,5 +130,5 @@ related:
 - [[闲鱼 AI 智能监控系统]]
 - [[Cloudflare 多阶段安全审计 Skill]]
 - [[Kronos：面向金融K线序列的首个开源基础模型]]
+- [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[TradingAgents 多智能体金融交易框架]]
-- [[移动应用商店合规预提交检查]]
