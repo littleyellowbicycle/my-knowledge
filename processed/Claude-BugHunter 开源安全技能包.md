@@ -3,7 +3,7 @@ title: Claude-BugHunter 开源安全技能包
 source: raw_20261117_233107_6110015a
 source_url: https://github.com/elementalsouls/Claude-BugHunter
 created: '2026-11-17'
-updated: '2026-12-04'
+updated: '2026-12-05'
 tags:
 - AI
 - 开源项目
@@ -23,7 +23,7 @@ related:
 - OpenWorker：本地优先的桌面智能体与 Harness SDK
 - 移动应用商店合规预提交检查
 - 闲鱼 AI 智能监控系统
-- Infisical 开源安全基础设施平台
+- Infisical 开源安全基础设施概览
 ---
 
 # Claude-BugHunter 开源安全技能包
@@ -118,4 +118,4 @@ Anthropic 的运行时网络安全策略可能拒绝部分漏洞利用或进攻�
 - [[OpenWorker：本地优先的桌面智能体与 Harness SDK]]
 - [[移动应用商店合规预提交检查]]
 - [[闲鱼 AI 智能监控系统]]
-- [[Infisical 开源安全基础设施平台]]
+- [[Infisical 开源安全基础设施概览]]

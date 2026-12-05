@@ -382,6 +382,93 @@
       ],
       "note_count": 40
     },
+    "开源项目": {
+      "notes": [
+        "Bitcoin Core 开发测试与发布流程.md",
+        "Chrome DevTools MCP 浏览器代理指南.md",
+        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
+        "Claude-BugHunter 开源安全技能包.md",
+        "Cloudflare 多阶段安全审计 Skill.md",
+        "Cursor 插件生态与官方集成目录.md",
+        "ECC：AI 编程代理工程系统.md",
+        "Figma MCP Server 配置与代码生成实践.md",
+        "Free Claude Code 多模型编程代理网关.md",
+        "Infisical 开源安全基础设施概览.md",
+        "Kronos：面向金融K线序列的首个开源基础模型.md",
+        "LLM 驱动的多市场股票分析工作台.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "OpenBot：自托管 AI 同事平台.md",
+        "OpenShell 自主 AI 智能体安全运行时.md",
+        "OpenUI 生成式 UI 框架与 OpenUI Lang.md",
+        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
+        "Qbot 开源量化交易闭环系统.md",
+        "Qbot 量化交易平台与均线类策略实现.md",
+        "SkillSpector：AI Agent 技能安全扫描器.md",
+        "Strata 本地大模型推理引擎.md",
+        "Sure 开源个人理财应用.md",
+        "TradingAgents 多智能体金融交易框架.md",
+        "Unsloth 本地模型训练与部署工具链.md",
+        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
+        "awesome-design-md：DESIGN.md 驱动的 AI 界面生成规范库.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "llama.cpp 本地大模型推理与部署.md",
+        "mattpocock skills：真实工程导向的 AI 智能体技能集.md",
+        "oMLX：Apple Silicon 本地大模型推理服务.md",
+        "wacrm：自托管 WhatsApp CRM 开源模板.md",
+        "七年自建趋势跟踪交易系统实战复盘.md",
+        "移动应用商店合规预提交检查.md",
+        "闲鱼 AI 智能监控系统.md"
+      ],
+      "subtopics": [
+        "AI",
+        "风险控制",
+        "量化交易"
+      ],
+      "note_count": 35
+    },
+    "AI": {
+      "notes": [
+        "AI 供应链卡脖子环节投资框架.md",
+        "AI供应链卡脖子环节挖掘框架.md",
+        "Chrome DevTools MCP 浏览器代理指南.md",
+        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
+        "Claude-BugHunter 开源安全技能包.md",
+        "Cloudflare 多阶段安全审计 Skill.md",
+        "Cursor 插件生态与官方集成目录.md",
+        "ECC：AI 编程代理工程系统.md",
+        "Figma MCP Server 配置与代码生成实践.md",
+        "Free Claude Code 多模型编程代理网关.md",
+        "Infisical 开源安全基础设施概览.md",
+        "Kronos：面向金融K线序列的首个开源基础模型.md",
+        "LLM 驱动的多市场股票分析工作台.md",
+        "OpenBot：自托管 AI 同事平台.md",
+        "OpenShell 自主 AI 智能体安全运行时.md",
+        "OpenUI 生成式 UI 框架与 OpenUI Lang.md",
+        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
+        "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
+        "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
+        "SkillSpector：AI Agent 技能安全扫描器.md",
+        "Strata 本地大模型推理引擎.md",
+        "Sure 开源个人理财应用.md",
+        "TradingAgents 多智能体金融交易框架.md",
+        "Unsloth 本地模型训练与部署工具链.md",
+        "awesome-design-md：DESIGN.md 驱动的 AI 界面生成规范库.md",
+        "llama.cpp 本地大模型推理与部署.md",
+        "mattpocock skills：真实工程导向的 AI 智能体技能集.md",
+        "oMLX：Apple Silicon 本地大模型推理服务.md",
+        "wacrm：自托管 WhatsApp CRM 开源模板.md",
+        "移动应用商店合规预提交检查.md",
+        "财报分析框架蒸馏为 AI Skill 的实践.md",
+        "闲鱼 AI 智能监控系统.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "风险控制",
+        "投资"
+      ],
+      "note_count": 32
+    },
     "风险控制": {
       "notes": [
         "20万现金的阶梯式资产配置方案.md",
@@ -422,45 +509,6 @@
         "AI"
       ],
       "note_count": 31
-    },
-    "开源项目": {
-      "notes": [
-        "Bitcoin Core 项目与开发流程.md",
-        "Chrome DevTools MCP 浏览器控制方案.md",
-        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
-        "Claude-BugHunter 开源安全技能包.md",
-        "Cloudflare 多阶段安全审计 Skill.md",
-        "Cursor 插件市场架构与官方生态.md",
-        "Droidspaces：Android 与 Linux 容器运行时.md",
-        "ECC：AI 编程代理工程系统.md",
-        "Infisical 开源安全基础设施平台.md",
-        "Kronos：面向金融K线序列的首个开源基础模型.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "OpenBot：自托管 AI 同事平台.md",
-        "OpenShell 自主 AI 智能体安全运行时.md",
-        "OpenUI 生成式 UI 流式框架.md",
-        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "Qbot 开源量化交易平台与经典技术指标策略实现.md",
-        "Qbot 开源量化交易闭环系统.md",
-        "Qbot 量化交易平台与均线类策略实现.md",
-        "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Sure 开源个人理财应用.md",
-        "TradingAgents 多智能体金融交易框架.md",
-        "Wealthfolio：本地优先的个人财务追踪开源工具.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
-        "mattpocock skills AI 编程工程实践集.md",
-        "七年自建趋势跟踪交易系统实战复盘.md",
-        "巴西自由大学计算机科学自学路线.md",
-        "移动应用商店合规预提交检查.md",
-        "闲鱼 AI 智能监控系统.md"
-      ],
-      "subtopics": [
-        "AI",
-        "风险控制",
-        "量化交易"
-      ],
-      "note_count": 29
     },
     "基金": {
       "notes": [
@@ -533,40 +581,6 @@
         "开源项目"
       ],
       "note_count": 26
-    },
-    "AI": {
-      "notes": [
-        "AI 供应链卡脖子环节投资框架.md",
-        "AI供应链卡脖子环节挖掘框架.md",
-        "Chrome DevTools MCP 浏览器控制方案.md",
-        "Claude Trading Skills：个人投资者 AI 交易工作流.md",
-        "Claude-BugHunter 开源安全技能包.md",
-        "Cloudflare 多阶段安全审计 Skill.md",
-        "Cursor 插件市场架构与官方生态.md",
-        "ECC：AI 编程代理工程系统.md",
-        "Infisical 开源安全基础设施平台.md",
-        "Kronos：面向金融K线序列的首个开源基础模型.md",
-        "LLM 驱动的多市场股票分析工作台.md",
-        "OpenBot：自托管 AI 同事平台.md",
-        "OpenShell 自主 AI 智能体安全运行时.md",
-        "OpenUI 生成式 UI 流式框架.md",
-        "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
-        "Serenity 选股框架：基于贝叶斯推理的 A 股基本面研究方法论.md",
-        "Serenity选股方法论：贝叶斯推理驱动的A股基本面研究框架.md",
-        "SkillSpector：AI Agent 技能安全扫描器.md",
-        "Sure 开源个人理财应用.md",
-        "TradingAgents 多智能体金融交易框架.md",
-        "mattpocock skills AI 编程工程实践集.md",
-        "移动应用商店合规预提交检查.md",
-        "财报分析框架蒸馏为 AI Skill 的实践.md",
-        "闲鱼 AI 智能监控系统.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "风险控制",
-        "投资"
-      ],
-      "note_count": 24
     },
     "知乎": {
       "notes": [
@@ -1039,7 +1053,7 @@
     },
     "管理": {
       "notes": [
-        "Infisical 开源安全基础设施平台.md",
+        "Infisical 开源安全基础设施概览.md",
         "七年自建趋势跟踪交易系统实战复盘.md",
         "大跌复盘三件事与组合沙箱工具.md",
         "家庭抗周期运营二十条：从收入、资产到关系的全盘规划.md",
@@ -1124,6 +1138,22 @@
       ],
       "note_count": 6
     },
+    "大语言模型": {
+      "notes": [
+        "AI 时代个人量化交易可行路径与核心铁律.md",
+        "AI时代个人量化生存指南.md",
+        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
+        "OpenUI 生成式 UI 框架与 OpenUI Lang.md",
+        "daily_stock_analysis 项目11策略与LLM量化框架解析.md",
+        "llama.cpp 本地大模型推理与部署.md"
+      ],
+      "subtopics": [
+        "量化交易",
+        "投资",
+        "开源项目"
+      ],
+      "note_count": 6
+    },
     "周期理论": {
       "notes": [
         "K线圆弧角度分析的核心观点.md",
@@ -1156,21 +1186,6 @@
       ],
       "note_count": 6
     },
-    "大语言模型": {
-      "notes": [
-        "AI 时代个人量化交易可行路径与核心铁律.md",
-        "AI时代个人量化生存指南.md",
-        "LLM辅助量化交易 daily_stock_analysis 11策略解析.md",
-        "OpenUI 生成式 UI 流式框架.md",
-        "daily_stock_analysis 项目11策略与LLM量化框架解析.md"
-      ],
-      "subtopics": [
-        "量化交易",
-        "投资",
-        "开源项目"
-      ],
-      "note_count": 5
-    },
     "量化因子": {
       "notes": [
         "CH4 因子模型 A股四因子实战拆解.md",
@@ -1188,7 +1203,7 @@
     },
     "自动化": {
       "notes": [
-        "Chrome DevTools MCP 浏览器控制方案.md",
+        "Chrome DevTools MCP 浏览器代理指南.md",
         "用 OpenClaw 搭建个人股票分析 Agent.md",
         "用OpenClaw搭建个人股票分析Agent.md",
         "移动应用商店合规预提交检查.md",
@@ -1462,6 +1477,19 @@
         "量化交易",
         "时序预测",
         "Transformer"
+      ],
+      "note_count": 3
+    },
+    "本地部署": {
+      "notes": [
+        "Strata 本地大模型推理引擎.md",
+        "Unsloth 本地模型训练与部署工具链.md",
+        "llama.cpp 本地大模型推理与部署.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "大语言模型"
       ],
       "note_count": 3
     },
@@ -1817,6 +1845,18 @@
       ],
       "note_count": 2
     },
+    "区块链": {
+      "notes": [
+        "Bitcoin Core 开发测试与发布流程.md",
+        "知乎高资金量交易者推荐三人.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "比特币",
+        "软件测试"
+      ],
+      "note_count": 2
+    },
     "BOLL指标": {
       "notes": [
         "BOLL短线两种高胜率策略与仓位管理.md",
@@ -1831,13 +1871,25 @@
     },
     "MCP": {
       "notes": [
-        "Chrome DevTools MCP 浏览器控制方案.md",
-        "Cursor 插件市场架构与官方生态.md"
+        "Chrome DevTools MCP 浏览器代理指南.md",
+        "Figma MCP Server 配置与代码生成实践.md"
       ],
       "subtopics": [
         "开源项目",
         "AI",
         "自动化"
+      ],
+      "note_count": 2
+    },
+    "开发者工具": {
+      "notes": [
+        "Chrome DevTools MCP 浏览器代理指南.md",
+        "Cursor 插件生态与官方集成目录.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "MCP"
       ],
       "note_count": 2
     },
@@ -1901,6 +1953,18 @@
       ],
       "note_count": 2
     },
+    "模型推理": {
+      "notes": [
+        "llama.cpp 本地大模型推理与部署.md",
+        "oMLX：Apple Silicon 本地大模型推理服务.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "大语言模型"
+      ],
+      "note_count": 2
+    },
     "本地优先": {
       "notes": [
         "OpenWorker：本地优先的桌面智能体与 Harness SDK.md",
@@ -1946,6 +2010,18 @@
         "A股",
         "AI",
         "Serenity"
+      ],
+      "note_count": 2
+    },
+    "自托管": {
+      "notes": [
+        "Sure 开源个人理财应用.md",
+        "wacrm：自托管 WhatsApp CRM 开源模板.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "个人理财"
       ],
       "note_count": 2
     },
@@ -2744,6 +2820,28 @@
       ],
       "note_count": 1
     },
+    "设计系统": {
+      "notes": [
+        "awesome-design-md：DESIGN.md 驱动的 AI 界面生成规范库.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "设计规范"
+      ],
+      "note_count": 1
+    },
+    "设计规范": {
+      "notes": [
+        "awesome-design-md：DESIGN.md 驱动的 AI 界面生成规范库.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "设计系统"
+      ],
+      "note_count": 1
+    },
     "慢牛": {
       "notes": [
         "A股三次冲关4000点的逻辑变迁与策略比较.md"
@@ -2845,34 +2943,23 @@
     },
     "比特币": {
       "notes": [
-        "Bitcoin Core 项目与开发流程.md"
+        "Bitcoin Core 开发测试与发布流程.md"
       ],
       "subtopics": [
         "开源项目",
-        "节点软件",
-        "代码审查"
+        "区块链",
+        "软件测试"
       ],
       "note_count": 1
     },
-    "节点软件": {
+    "软件测试": {
       "notes": [
-        "Bitcoin Core 项目与开发流程.md"
+        "Bitcoin Core 开发测试与发布流程.md"
       ],
       "subtopics": [
         "开源项目",
         "比特币",
-        "代码审查"
-      ],
-      "note_count": 1
-    },
-    "代码审查": {
-      "notes": [
-        "Bitcoin Core 项目与开发流程.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "比特币",
-        "节点软件"
+        "区块链"
       ],
       "note_count": 1
     },
@@ -2895,17 +2982,6 @@
         "量化交易",
         "量化因子",
         "A股"
-      ],
-      "note_count": 1
-    },
-    "Web 性能": {
-      "notes": [
-        "Chrome DevTools MCP 浏览器控制方案.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "AI",
-        "MCP"
       ],
       "note_count": 1
     },
@@ -2955,45 +3031,23 @@
     },
     "Cursor插件": {
       "notes": [
-        "Cursor 插件市场架构与官方生态.md"
+        "Cursor 插件生态与官方集成目录.md"
       ],
       "subtopics": [
         "AI",
         "开源项目",
-        "MCP"
+        "开发者工具"
       ],
       "note_count": 1
     },
-    "容器运行时": {
+    "第三方集成": {
       "notes": [
-        "Droidspaces：Android 与 Linux 容器运行时.md"
+        "Cursor 插件生态与官方集成目录.md"
       ],
       "subtopics": [
+        "AI",
         "开源项目",
-        "移动端容器",
-        "容器安全"
-      ],
-      "note_count": 1
-    },
-    "移动端容器": {
-      "notes": [
-        "Droidspaces：Android 与 Linux 容器运行时.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "容器运行时",
-        "容器安全"
-      ],
-      "note_count": 1
-    },
-    "容器安全": {
-      "notes": [
-        "Droidspaces：Android 与 Linux 容器运行时.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "容器运行时",
-        "移动端容器"
+        "Cursor插件"
       ],
       "note_count": 1
     },
@@ -3050,14 +3104,58 @@
       ],
       "note_count": 1
     },
-    "身份安全": {
+    "Figma": {
       "notes": [
-        "Infisical 开源安全基础设施平台.md"
+        "Figma MCP Server 配置与代码生成实践.md"
       ],
       "subtopics": [
-        "开源项目",
         "AI",
-        "管理"
+        "开源项目",
+        "MCP"
+      ],
+      "note_count": 1
+    },
+    "设计转代码": {
+      "notes": [
+        "Figma MCP Server 配置与代码生成实践.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "MCP"
+      ],
+      "note_count": 1
+    },
+    "编程助手": {
+      "notes": [
+        "Free Claude Code 多模型编程代理网关.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "模型路由"
+      ],
+      "note_count": 1
+    },
+    "模型路由": {
+      "notes": [
+        "Free Claude Code 多模型编程代理网关.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "编程助手"
+      ],
+      "note_count": 1
+    },
+    "LLM网关": {
+      "notes": [
+        "Free Claude Code 多模型编程代理网关.md"
+      ],
+      "subtopics": [
+        "AI",
+        "开源项目",
+        "编程助手"
       ],
       "note_count": 1
     },
@@ -3138,36 +3236,58 @@
       ],
       "note_count": 1
     },
-    "软件工程": {
+    "智能体技能": {
       "notes": [
-        "mattpocock skills AI 编程工程实践集.md"
+        "mattpocock skills：真实工程导向的 AI 智能体技能集.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
+        "AI",
+        "软件工程"
+      ],
+      "note_count": 1
+    },
+    "软件工程": {
+      "notes": [
+        "mattpocock skills：真实工程导向的 AI 智能体技能集.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
         "智能体技能"
       ],
       "note_count": 1
     },
-    "智能体技能": {
+    "开发工作流": {
       "notes": [
-        "mattpocock skills AI 编程工程实践集.md"
+        "mattpocock skills：真实工程导向的 AI 智能体技能集.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "软件工程"
+        "AI",
+        "智能体技能"
       ],
       "note_count": 1
     },
-    "开发工具": {
+    "本地大模型": {
       "notes": [
-        "mattpocock skills AI 编程工程实践集.md"
+        "oMLX：Apple Silicon 本地大模型推理服务.md"
       ],
       "subtopics": [
-        "AI",
         "开源项目",
-        "软件工程"
+        "AI",
+        "模型推理"
+      ],
+      "note_count": 1
+    },
+    "Apple Silicon": {
+      "notes": [
+        "oMLX：Apple Silicon 本地大模型推理服务.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "本地大模型"
       ],
       "note_count": 1
     },
@@ -3217,7 +3337,7 @@
     },
     "生成式UI": {
       "notes": [
-        "OpenUI 生成式 UI 流式框架.md"
+        "OpenUI 生成式 UI 框架与 OpenUI Lang.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3228,7 +3348,7 @@
     },
     "流式渲染": {
       "notes": [
-        "OpenUI 生成式 UI 流式框架.md"
+        "OpenUI 生成式 UI 框架与 OpenUI Lang.md"
       ],
       "subtopics": [
         "开源项目",
@@ -3369,14 +3489,25 @@
       ],
       "note_count": 1
     },
-    "自托管": {
+    "推理引擎": {
       "notes": [
-        "Sure 开源个人理财应用.md"
+        "Strata 本地大模型推理引擎.md"
       ],
       "subtopics": [
         "开源项目",
-        "个人理财",
-        "AI"
+        "AI",
+        "本地部署"
+      ],
+      "note_count": 1
+    },
+    "大模型": {
+      "notes": [
+        "Strata 本地大模型推理引擎.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "本地部署"
       ],
       "note_count": 1
     },
@@ -3388,6 +3519,17 @@
         "AI",
         "开源项目",
         "交易"
+      ],
+      "note_count": 1
+    },
+    "大模型微调": {
+      "notes": [
+        "Unsloth 本地模型训练与部署工具链.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "本地部署"
       ],
       "note_count": 1
     },
@@ -3432,6 +3574,17 @@
         "V2EX",
         "Nodeseek",
         "Linux.do"
+      ],
+      "note_count": 1
+    },
+    "WhatsApp CRM": {
+      "notes": [
+        "wacrm：自托管 WhatsApp CRM 开源模板.md"
+      ],
+      "subtopics": [
+        "开源项目",
+        "AI",
+        "自托管"
       ],
       "note_count": 1
     },
@@ -3959,39 +4112,6 @@
         "选股",
         "涨停板",
         "小市值"
-      ],
-      "note_count": 1
-    },
-    "计算机教育": {
-      "notes": [
-        "巴西自由大学计算机科学自学路线.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "自主学习",
-        "课程体系"
-      ],
-      "note_count": 1
-    },
-    "自主学习": {
-      "notes": [
-        "巴西自由大学计算机科学自学路线.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "计算机教育",
-        "课程体系"
-      ],
-      "note_count": 1
-    },
-    "课程体系": {
-      "notes": [
-        "巴西自由大学计算机科学自学路线.md"
-      ],
-      "subtopics": [
-        "开源项目",
-        "计算机教育",
-        "自主学习"
       ],
       "note_count": 1
     },
@@ -4830,17 +4950,6 @@
       "note_count": 1
     },
     "经验分享": {
-      "notes": [
-        "知乎高资金量交易者推荐三人.md"
-      ],
-      "subtopics": [
-        "投资",
-        "交易",
-        "知乎"
-      ],
-      "note_count": 1
-    },
-    "区块链": {
       "notes": [
         "知乎高资金量交易者推荐三人.md"
       ],
@@ -5694,5 +5803,5 @@
       "note_count": 1
     }
   },
-  "last_rebuilt": "2026-12-04T23:37:08"
+  "last_rebuilt": "2026-12-05T23:40:07"
 }
